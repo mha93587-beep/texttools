@@ -6,14 +6,14 @@ import { toolsConfig } from "@/config/toolsConfig";
  * 
  * Includes:
  * - Homepage
- * - All tool pages
+ * - All tool pages (with short URLs)
  */
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://texttools.dev";
 
-  // Generate tool pages
+  // Generate tool pages with short URLs
   const toolPages = toolsConfig.map((tool) => ({
-    url: `${baseUrl}/tools/${tool.slug}`,
+    url: `${baseUrl}/${tool.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.8,

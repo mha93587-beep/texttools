@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { toolsConfig, getToolBySlug } from "@/config/toolsConfig";
-import { ToolWrapper } from "@/components/tools/ToolWrapper";
+import { ToolPageClient } from "@/components/tools/ToolPageClient";
 
 interface ToolPageProps {
   params: Promise<{
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
       description: tool.description,
     },
     alternates: {
-      canonical: `/tools/${tool.slug}`,
+      canonical: `/${tool.slug}`,
     },
   };
 }
@@ -68,7 +68,7 @@ export default async function ToolPage({ params }: ToolPageProps) {
     notFound();
   }
 
-  // Generate JSON-LD structured data for SEO
+  // Generate JSON-LD structured data for SEO (only serializable data)
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
@@ -97,6 +97,7 @@ export default async function ToolPage({ params }: ToolPageProps) {
     })),
   };
 
+  // Pass only serializable props to the client component
   return (
     <>
       {/* JSON-LD Structured Data */}
@@ -109,8 +110,8 @@ export default async function ToolPage({ params }: ToolPageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      {/* Tool Content */}
-      <ToolWrapper tool={tool} />
+      {/* Tool Content - Client Component handles the tool lookup */}
+      <ToolPageClient slug={slug} />
     </>
   );
 }

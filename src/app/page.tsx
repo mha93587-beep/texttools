@@ -142,7 +142,7 @@ export default function Homepage() {
               {toolsConfig.slice(0, 4).map((tool) => (
                 <a
                   key={tool.id}
-                  href={`/tools/${tool.slug}`}
+                  href={`/${tool.slug}`}
                   className="inline-flex items-center gap-1.5 px-4 py-2 text-sm font-medium rounded-full bg-white dark:bg-card border shadow-sm hover:shadow-md hover:border-emerald-500/50 transition-all"
                 >
                   <tool.icon className="h-4 w-4 text-emerald-600" />

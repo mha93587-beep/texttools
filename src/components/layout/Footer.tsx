@@ -11,10 +11,10 @@ export function Footer() {
   const currentYear = new Date().getFullYear();
 
   const toolLinks = [
-    { href: "/tools/word-counter", label: "Word Counter" },
-    { href: "/tools/case-converter", label: "Case Converter" },
-    { href: "/tools/remove-duplicate-lines", label: "Remove Duplicates" },
-    { href: "/tools/lorem-ipsum-generator", label: "Lorem Ipsum" },
+    { href: "/word-counter", label: "Word Counter" },
+    { href: "/case-converter", label: "Case Converter" },
+    { href: "/remove-duplicate-lines", label: "Remove Duplicates" },
+    { href: "/lorem-ipsum-generator", label: "Lorem Ipsum" },
   ];
 
   const resourceLinks = [

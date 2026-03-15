@@ -215,3 +215,263 @@ Use 'kill 325' to stop it.
  GET / 200 in 22ms (compile: 1867µs, render: 20ms)
 ✓ Compiled in 367ms
 ✓ Compiled in 98ms
+==========================================
+[2026-03-15 06:56:16] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.10ms] ".env"
+bun install v1.3.10 (30e609e0)
+
+427 packages installed [2.94s]
+==========================================
+[2026-03-15 06:56:19] Completed: bun install
+[LOG] Step: bun install | Duration: 3s
+==========================================
+
+==========================================
+[2026-03-15 06:56:19] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "custom.db" at "file:/home/z/my-project/db/custom.db"
+
+The database is already in sync with the Prisma schema.
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 77ms
+
+==========================================
+[2026-03-15 06:56:21] Completed: bun run db:push
+[LOG] Step: bun run db:push | Duration: 2s
+==========================================
+
+==========================================
+[2026-03-15 06:56:21] Starting: Starting Next.js dev server
+==========================================
+[BUN] Starting development server...
+==========================================
+$ next dev -p 3000 2>&1 | tee dev.log
+[2026-03-15 06:56:21] Completed: Starting Next.js dev server
+[LOG] Step: Starting Next.js dev server | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-15 06:56:21] Starting: Waiting for Next.js dev server
+==========================================
+Waiting for Next.js dev server to be ready on localhost:3000...
+Attempt 1/60: Next.js dev server not ready yet, waiting...
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.5.69:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+✓ Ready in 949ms
+Next.js dev server is ready!
+ GET / 200 in 3.4s (compile: 3.1s, render: 306ms)
+==========================================
+[2026-03-15 06:56:25] Completed: Waiting for Next.js dev server
+[LOG] Step: Waiting for Next.js dev server | Duration: 4s
+==========================================
+
+==========================================
+ GET / 200 in 3.4s (compile: 3.0s, render: 387ms)
+[2026-03-15 06:56:25] Starting: Health check
+==========================================
+[BUN] Performing health check...
+ GET / 200 in 78ms (compile: 1891µs, render: 76ms)
+[BUN] Health check passed
+==========================================
+[2026-03-15 06:56:26] Completed: Health check
+[LOG] Step: Health check | Duration: 1s
+==========================================
+
+==========================================
+[2026-03-15 06:56:26] Starting: Starting mini-services
+==========================================
+Found mini-services directory, scanning for sub-services...
+Mini-services startup completed. Started 0 service(s).
+==========================================
+[2026-03-15 06:56:26] Completed: Starting mini-services
+[LOG] Step: Starting mini-services | Duration: 0s
+==========================================
+
+Next.js dev server is running in background (PID: 273).
+Use 'kill 273' to stop it.
+ GET / 200 in 175ms (compile: 3ms, render: 172ms)
+ GET / 200 in 104ms (compile: 7ms, render: 97ms)
+⚠ Cross origin request detected from preview-chat-1888895b-0b1b-4998-82f2-2fb0a08d48a6.space.z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: {$$typeof: ..., render: ...}, category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: ...}
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function FileText}
+                          ^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '129232857'
+}
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: ..., category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: function wordCounterLogic}
+                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1666835609'
+}
+ GET /tools/word-counter 500 in 1700ms (compile: 921ms, generate-params: 412ms, render: 779ms)
+ GET / 200 in 57ms (compile: 3ms, render: 54ms)
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: {$$typeof: ..., render: ...}, category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: ...}
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function FileText}
+                          ^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '129232857'
+}
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: ..., category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: function wordCounterLogic}
+                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1666835609'
+}
+ GET /tools/word-counter 200 in 732ms (compile: 36ms, generate-params: 31ms, render: 697ms)
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: {$$typeof: ..., render: ...}, category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: ...}
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function FileText}
+                          ^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '129232857'
+}
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: ..., category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: function wordCounterLogic}
+                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1666835609'
+}
+ GET /tools/word-counter 200 in 655ms (compile: 28ms, generate-params: 22ms, render: 627ms)
+ GET / 200 in 81ms (compile: 6ms, render: 75ms)
+ GET / 200 in 71ms (compile: 2ms, render: 68ms)
+ GET / 200 in 59ms (compile: 1957µs, render: 57ms)
+ GET / 200 in 59ms (compile: 2ms, render: 57ms)
+ GET / 200 in 53ms (compile: 1960µs, render: 51ms)
+Only plain objects can be passed to Client Components from Server Components. Classes or other objects with methods are not supported.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: {$$typeof: ..., render: ...}, category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: ...}
+                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {$$typeof: ..., render: function FileText}
+                          ^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '129232857'
+}
+⨯ Error: Functions cannot be passed directly to Client Components unless you explicitly expose it by marking it with "use server". Or maybe you meant to call this function rather than return it.
+  {id: ..., slug: ..., title: ..., shortDescription: ..., description: ..., icon: ..., category: ..., keywords: ..., faqs: ..., howToUse: ..., logicFunction: function wordCounterLogic}
+                                                                                                                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    at stringify (<anonymous>) {
+  digest: '1666835609'
+}
+ GET /tools/word-counter 200 in 634ms (compile: 26ms, generate-params: 23ms, render: 608ms)
+✓ Compiled in 204ms
+ GET / 500 in 1111ms (compile: 988ms, render: 123ms)
+✓ Compiled in 134ms
+ GET / 200 in 78ms (compile: 4ms, render: 74ms)
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames {
+  page: '/tools/word-counter'
+}
+ GET /tools/word-counter 500 in 873ms (compile: 852ms, generate-params: 49ms, render: 21ms)
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames {
+  page: '/tools/word-counter'
+}
+ GET /tools/word-counter 500 in 739ms (compile: 727ms, generate-params: 24ms, render: 12ms)
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames
+⨯ Error: The default export is not a React Component in "/tools/[slug]/not-found"
+    at ignore-listed frames {
+  page: '/tools/word-counter'
+}
+ GET /tools/word-counter 500 in 634ms (compile: 618ms, generate-params: 26ms, render: 16ms)
+ GET / 200 in 80ms (compile: 8ms, render: 71ms)
+ GET / 200 in 71ms (compile: 3ms, render: 68ms)
+ GET / 200 in 53ms (compile: 1796µs, render: 51ms)
+ GET / 200 in 65ms (compile: 3ms, render: 63ms)
+✓ Compiled in 137ms
+ GET / 200 in 19ms (compile: 1846µs, render: 18ms)
+ GET /tools/email-extractor 200 in 212ms (compile: 109ms, generate-params: 30ms, render: 103ms)
+✓ Compiled in 326ms
+ GET /tools/email-extractor 200 in 184ms (compile: 106ms, generate-params: 35ms, render: 78ms)
+ GET / 200 in 14ms (compile: 3ms, render: 11ms)
+ GET /tools/lorem-ipsum-generator 200 in 252ms (compile: 37ms, generate-params: 34ms, render: 216ms)
+ GET / 200 in 68ms (compile: 3ms, render: 65ms)
+ GET /tools/case-converter 200 in 60ms (compile: 33ms, generate-params: 30ms, render: 27ms)
+ GET / 200 in 70ms (compile: 3ms, render: 67ms)
+ GET / 200 in 69ms (compile: 3ms, render: 66ms)
+ GET / 200 in 62ms (compile: 5ms, render: 57ms)
+ GET /tools/character-counter 200 in 60ms (compile: 29ms, generate-params: 26ms, render: 31ms)
+ GET / 200 in 75ms (compile: 4ms, render: 71ms)
+ GET /tools/word-counter 200 in 62ms (compile: 29ms, generate-params: 24ms, render: 33ms)
+ GET /tools/remove-extra-spaces 200 in 51ms (compile: 29ms, generate-params: 27ms, render: 22ms)
+ GET / 200 in 69ms (compile: 4ms, render: 65ms)
+ GET /tools/sort-lines 200 in 66ms (compile: 33ms, generate-params: 30ms, render: 33ms)
+ GET / 200 in 14ms (compile: 3ms, render: 11ms)
+ GET /tools/[slug] 404 in 119ms (compile: 33ms, generate-params: 31ms, render: 86ms)
+ GET /sitemap.xml 200 in 491ms (compile: 478ms, render: 14ms)
+ GET / 200 in 86ms (compile: 2ms, render: 84ms)
+ GET / 200 in 51ms (compile: 1837µs, render: 49ms)
+ GET /tools/lorem-ipsum-generator 200 in 77ms (compile: 44ms, generate-params: 40ms, render: 34ms)
+ GET / 200 in 79ms (compile: 4ms, render: 75ms)
+ GET /tools/word-counter 200 in 118ms (compile: 32ms, generate-params: 26ms, render: 86ms)
+ GET / 200 in 19ms (compile: 3ms, render: 16ms)
+ GET / 200 in 62ms (compile: 2ms, render: 60ms)
+ GET /tools/remove-extra-spaces 200 in 69ms (compile: 35ms, generate-params: 31ms, render: 35ms)
+ GET /case-converter 404 in 755ms (compile: 636ms, render: 120ms)
+ GET / 200 in 75ms (compile: 3ms, render: 72ms)
+✓ Compiled in 91ms
+ GET /case-converter 200 in 1141ms (compile: 890ms, generate-params: 430ms, render: 251ms)
+ GET / 200 in 102ms (compile: 68ms, render: 34ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET /remove-duplicate-lines 200 in 99ms (compile: 57ms, generate-params: 53ms, render: 43ms)
+ GET /tools/case-converter 200 in 355ms (compile: 117ms, generate-params: 33ms, render: 238ms)
+ GET / 200 in 308ms (compile: 123ms, render: 185ms)
+ GET /text-reverser 200 in 92ms (compile: 57ms, generate-params: 47ms, render: 36ms)
+ GET /lorem-ipsum-generator 200 in 149ms (compile: 45ms, generate-params: 41ms, render: 104ms)
+ GET /tools/lorem-ipsum-generator 404 in 180ms (compile: 58ms, render: 122ms)
+ GET / 200 in 198ms (compile: 50ms, render: 148ms)
+ GET / 200 in 72ms (compile: 2ms, render: 70ms)
+ GET /lorem-ipsum-generator 200 in 130ms (compile: 45ms, generate-params: 39ms, render: 85ms)
+ GET /favicon.ico 404 in 127ms (compile: 41ms, generate-params: 37ms, render: 85ms)
+ GET / 200 in 73ms (compile: 2ms, render: 70ms)
+ GET /sitemap.xml 200 in 86ms (compile: 64ms, render: 22ms)
+⨯ A conflicting public file and page file was found for path /robots.txt https://nextjs.org/docs/messages/conflicting-public-file-page
+ GET /robots.txt 500 in 53ms (compile: 36ms, render: 18ms)
+ GET / 200 in 63ms (compile: 2ms, render: 61ms)
+ GET / 200 in 61ms (compile: 1928µs, render: 59ms)
+ GET / 200 in 57ms (compile: 2ms, render: 55ms)
+ GET / 200 in 65ms (compile: 1998µs, render: 63ms)
+ GET / 200 in 64ms (compile: 3ms, render: 61ms)
+ GET / 200 in 83ms (compile: 3ms, render: 80ms)
+ GET / 200 in 48ms (compile: 2ms, render: 46ms)
+ GET / 200 in 49ms (compile: 1964µs, render: 47ms)
+ GET / 200 in 50ms (compile: 2ms, render: 48ms)
+ GET / 200 in 49ms (compile: 2ms, render: 47ms)
+ GET /robots.txt 200 in 209ms (compile: 203ms, render: 6ms)
+ GET /robots.txt 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /lorem-ipsum-generator 200 in 133ms (compile: 42ms, generate-params: 39ms, render: 91ms)
+ GET / 200 in 17ms (compile: 4ms, render: 12ms)
+ GET / 200 in 15ms (compile: 2ms, render: 13ms)
+ GET / 200 in 79ms (compile: 6ms, render: 72ms)
+ GET / 200 in 68ms (compile: 2ms, render: 65ms)

@@ -17,7 +17,7 @@ export function ToolCard({ tool }: ToolCardProps) {
   const Icon = tool.icon;
 
   return (
-    <Link href={`/tools/${tool.slug}`}>
+    <Link href={`/${tool.slug}`}>
       <Card className="group h-full transition-all duration-300 hover:shadow-lg hover:shadow-emerald-500/10 hover:border-emerald-500/50 hover:-translate-y-1 cursor-pointer">
         <CardHeader>
           <div className="flex items-start justify-between">

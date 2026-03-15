@@ -484,3 +484,16 @@ Only plain objects can be passed to Client Components from Server Components. Cl
  GET / 200 in 62ms (compile: 2ms, render: 60ms)
 ✓ Compiled in 2.2s
  GET / 200 in 48ms (compile: 1751µs, render: 46ms)
+ GET / 200 in 52ms (compile: 1862µs, render: 50ms)
+ GET / 200 in 47ms (compile: 1825µs, render: 46ms)
+ GET / 200 in 44ms (compile: 1811µs, render: 43ms)
+ GET / 200 in 64ms (compile: 1880µs, render: 62ms)
+ GET / 200 in 235ms (compile: 55ms, render: 180ms)
+ GET / 200 in 48ms (compile: 1861µs, render: 46ms)
+ GET / 200 in 59ms (compile: 1977µs, render: 57ms)
+ GET / 200 in 54ms (compile: 3ms, render: 51ms)
+ GET / 200 in 54ms (compile: 1977µs, render: 52ms)
+ GET / 200 in 44ms (compile: 1841µs, render: 42ms)
+ GET / 200 in 47ms (compile: 1808µs, render: 45ms)
+ GET / 200 in 127ms (compile: 46ms, render: 81ms)
+✓ Compiled in 283ms

@@ -3,8 +3,11 @@ import { notFound } from "next/navigation";
 import { toolsConfig, getToolBySlug } from "@/config/toolsConfig";
 import { ToolPageClient } from "@/components/tools/ToolPageClient";
 
-export const runtime = "edge";
-export const dynamicParams = true; // Allow dynamic rendering for slugs not in generateStaticParams
+// Enable dynamic params for slugs not in generateStaticParams
+export const dynamicParams = true;
+
+// Force static rendering for Cloudflare Pages compatibility
+export const dynamic = "force-static";
 
 interface ToolPageProps {
   params: Promise<{

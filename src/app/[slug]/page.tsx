@@ -3,6 +3,9 @@ import { notFound } from "next/navigation";
 import { toolsConfig, getToolBySlug } from "@/config/toolsConfig";
 import { ToolPageClient } from "@/components/tools/ToolPageClient";
 
+export const runtime = "edge";
+export const dynamicParams = true; // Allow dynamic rendering for slugs not in generateStaticParams
+
 interface ToolPageProps {
   params: Promise<{
     slug: string;
